@@ -2,23 +2,445 @@
 <html lang="pt-AO">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vitrines · Mini Escritório – Digital</title>
-<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Mini Escritório – Digital · Vídeos, landing pages e design em Luanda</title>
+<meta name="description" content="Portfólio do Mini Escritório – Digital (Viana, Luanda): vídeos com motion graphics, landing pages e vitrines digitais, sites e design para pequenos negócios.">
+<meta property="og:title" content="Mini Escritório – Digital · Portfólio">
+<meta property="og:description" content="Veja os nossos trabalhos: vídeos com motion graphics, landing pages, sites e design.">
+<meta property="og:image" content="media/loja_capa.jpg">
+<meta name="theme-color" content="#0F3D3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0F3D3E;color:#F5F2EB;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:2rem;box-sizing:border-box}
-  h1{font-size:1.6rem;margin:.2rem 0 .6rem}
-  p{color:#B9E9D9;max-width:34ch;margin:0 auto 1.6rem;line-height:1.5}
-  a{display:inline-block;background:#6EE7B7;color:#0F3D3E;font-weight:700;text-decoration:none;padding:.9rem 1.5rem;border-radius:999px}
-  small{display:block;margin-top:2rem;color:#B9E9D9;opacity:.7}
+:root{--pet:#0F3D3E;--pet2:#123F40;--deep:#0a2a2b;--mint:#6EE7B7;--mint2:#B9E9D9;--paper:#F5F2EB;--sand:#E4DCCB;--ink:#1B1B1B;--sub:#4A5A57;--green:#1F7A62;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{margin:0;line-height:1.02;letter-spacing:-.03em;text-wrap:balance}
+.wrap{max-width:1160px;margin:0 auto;padding:0 1.25rem}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--green)}
+.dark .eyebrow{color:var(--mint)}
+.dot{color:var(--mint)}
+.light .dot{color:#2FBF8F}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s,box-shadow .35s}
+.nav.solid{background:rgba(15,61,62,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(185,233,217,.15)}
+.nav-in{max-width:1160px;margin:0 auto;padding:.8rem 1.25rem;display:flex;align-items:center;gap:1rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:#fff;margin-right:auto}
+.brand b{display:block;font-size:1.02rem;line-height:1}
+.brand small{font-size:.58rem;letter-spacing:.3em;color:var(--mint);font-weight:800}
+.links{display:none;gap:.3rem}
+.links a{color:var(--mint2);font-weight:600;font-size:.88rem;padding:.5rem .8rem;border-radius:999px}
+.links a:hover{background:rgba(110,231,183,.12);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;font-weight:800;font-size:.92rem;padding:.95rem 1.5rem;border:1.5px solid transparent;transition:transform .3s var(--ease),box-shadow .3s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-mint{background:var(--mint);color:var(--pet);box-shadow:0 14px 28px -14px rgba(110,231,183,.8)}
+.btn-ghost{border-color:rgba(185,233,217,.35);color:#fff}
+.btn-pet{background:var(--pet);color:#fff}
+.btn-sm{padding:.6rem 1rem;font-size:.82rem}
+
+/* hero */
+.hero{background:radial-gradient(70% 55% at 78% 45%,rgba(110,231,183,.22),transparent 70%),radial-gradient(60% 40% at 0% 100%,rgba(0,0,0,.35),transparent 70%),var(--pet);color:var(--paper);padding:6.5rem 0 4rem;position:relative;overflow:hidden}
+.hero-grid{display:grid;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(2.8rem,12vw,5.6rem);font-weight:800;letter-spacing:-.045em;margin:.9rem 0 1.1rem}
+.hero p.lead{font-size:1.08rem;line-height:1.6;color:var(--mint2);max-width:34ch;margin:0 0 1.8rem}
+.hero .ctas{display:flex;gap:.7rem;flex-wrap:wrap}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}
+.tags span{font-size:.76rem;font-weight:700;color:var(--mint2);border:1px solid rgba(185,233,217,.25);padding:.4rem .8rem;border-radius:999px}
+.stage{position:relative;height:clamp(420px,120vw,600px);max-width:420px;margin:0 auto;width:100%}
+.phone{position:absolute;width:62%;left:19%;top:2%;aspect-ratio:9/19;border-radius:34px;background:#0a0c0c;padding:8px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),inset 0 0 0 2px #2f3636;transform:rotate(-5deg);z-index:3}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover;border-radius:27px;background:#0a2425}
+.phone::after{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:28%;height:16px;border-radius:10px;background:#0a0c0c}
+.chip-float{position:absolute;z-index:4;background:var(--paper);color:var(--pet);border-radius:16px;padding:.7rem .9rem;font-size:.78rem;font-weight:700;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);display:flex;gap:.55rem;align-items:center;animation:bob 6s ease-in-out infinite}
+.chip-float i{width:30px;height:30px;border-radius:9px;background:var(--mint);display:grid;place-items:center;font-style:normal;flex:none}
+.cf1{left:0;top:16%}.cf2{right:0;top:48%;animation-delay:-2s}.cf3{left:4%;bottom:6%;animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.cursor{position:absolute;right:12%;bottom:18%;z-index:5;width:64px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45));animation:bob 5s ease-in-out infinite}
+
+/* stats */
+.stats{background:var(--deep);color:var(--paper)}
+.stats .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(185,233,217,.12)}
+.stat{background:var(--deep);padding:1.4rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--mint)}
+.stat span{font-size:.78rem;color:var(--mint2)}
+
+/* sections */
+.sec{padding:5rem 0}
+.sec-head{margin-bottom:2rem}
+.sec-head h2{font-size:clamp(2.2rem,9vw,3.6rem);font-weight:800;margin-top:.6rem}
+.sec-head p{color:var(--sub);font-size:1rem;line-height:1.6;max-width:46ch;margin:.9rem 0 0}
+.dark{background:var(--pet);color:var(--paper)}
+.dark .sec-head p{color:var(--mint2)}
+
+/* filters */
+.filters{display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:none;margin-bottom:1.6rem;padding-bottom:2px}
+.filters::-webkit-scrollbar{display:none}
+.filters button{flex:none;border:1px solid var(--sand);background:#fff;color:var(--pet);font-weight:700;font-size:.85rem;padding:.6rem 1.1rem;border-radius:999px;transition:all .25s}
+.filters button.on{background:var(--pet);border-color:var(--pet);color:#fff}
+
+/* work cards */
+.works{display:grid;gap:1.2rem}
+.work{background:#fff;border:1px solid var(--sand);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s}
+.work:hover{transform:translateY(-4px);box-shadow:0 30px 50px -30px rgba(15,61,62,.45)}
+.work.hide{display:none}
+.work-media{position:relative;background:var(--pet);overflow:hidden}
+.work-body{padding:1.3rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-body .kind{font-size:.66rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.work-body h3{font-size:1.45rem;font-weight:800}
+.work-body p{margin:0;color:var(--sub);font-size:.9rem;line-height:1.55;flex:1}
+.work-body .row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.pill{font-size:.72rem;font-weight:700;color:var(--pet);background:#EEF8F3;border-radius:999px;padding:.32rem .7rem}
+
+/* video card */
+.vid{aspect-ratio:4/5;display:grid;place-items:center;background:radial-gradient(60% 60% at 50% 40%,rgba(110,231,183,.25),transparent 70%),var(--pet);cursor:pointer;border:none;width:100%;padding:0}
+.vid .mini{height:88%;aspect-ratio:9/16;border-radius:20px;overflow:hidden;box-shadow:0 30px 50px -20px rgba(0,0,0,.6);border:3px solid #0a0c0c;position:relative}
+.vid .mini video,.vid .mini img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;margin:auto;width:70px;height:70px;border-radius:50%;background:var(--mint);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(110,231,183,.25);transition:transform .3s var(--ease)}
+.vid:hover .play{transform:scale(1.08)}
+/* phone trio */
+.trio{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;gap:4%;padding:6% 4%;background:radial-gradient(60% 60% at 50% 50%,rgba(178,58,84,.35),transparent 70%),#1c1614}
+.trio img{width:30%;border-radius:16px;border:3px solid #0a0c0c;box-shadow:0 24px 40px -18px rgba(0,0,0,.7)}
+.trio img:nth-child(2){width:34%;transform:translateY(-6%)}
+/* browser */
+.browser{aspect-ratio:4/5;display:grid;place-items:center;padding:8%;background:linear-gradient(160deg,#E4DCCB,#d6ccb6)}
+.bwin{width:100%;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 50px -24px rgba(15,61,62,.5)}
+.bbar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#efebe2}
+.bbar i{width:9px;height:9px;border-radius:50%;background:#d0c8b8}
+.bbar span{margin-left:8px;flex:1;background:#fff;border-radius:6px;font-size:.7rem;color:var(--sub);padding:4px 8px}
+.bbody{aspect-ratio:16/11;background:radial-gradient(70% 60% at 80% 30%,rgba(110,231,183,.35),transparent 70%),linear-gradient(135deg,#0F3D3E,#082627);color:#fff;padding:9%;display:flex;flex-direction:column;justify-content:center;gap:.4rem}
+.bbody b{font-size:clamp(1.2rem,5vw,1.7rem);line-height:1.05}
+.bbody small{color:var(--mint2);font-size:.72rem}
+.bbody em{font-style:normal;display:inline-block;margin-top:.5rem;background:var(--mint);color:var(--pet);font-weight:800;font-size:.66rem;padding:.4rem .7rem;border-radius:999px;width:max-content}
+/* design mosaic */
+.mosaic{aspect-ratio:4/5;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;background:var(--pet)}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:12px;cursor:zoom-in}
+
+/* services */
+.svcs{display:grid;gap:1rem}
+.svc{border:1px solid rgba(185,233,217,.18);background:rgba(245,242,235,.04);border-radius:24px;padding:1.5rem}
+.svc .ic{width:52px;height:52px;border-radius:15px;background:var(--mint);display:grid;place-items:center;margin-bottom:1rem}
+.svc h3{font-size:1.3rem;font-weight:800;margin-bottom:.5rem}
+.svc p{margin:0;color:var(--mint2);font-size:.9rem;line-height:1.55}
+.svc ul{margin:.9rem 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem}
+.svc li{font-size:.72rem;font-weight:700;color:var(--mint);border:1px solid rgba(110,231,183,.35);border-radius:999px;padding:.3rem .65rem}
+
+/* packages */
+.tabs{display:inline-flex;background:#fff;border:1px solid var(--sand);border-radius:999px;padding:4px;margin-bottom:1.6rem}
+.tabs button{border:none;background:none;font-weight:800;font-size:.85rem;color:var(--sub);padding:.65rem 1.1rem;border-radius:999px}
+.tabs button.on{background:var(--pet);color:#fff}
+.pk-group{display:none;gap:1rem}
+.pk-group.on{display:grid}
+.pk{background:#fff;border:1px solid var(--sand);border-radius:24px;padding:1.5rem;display:flex;flex-direction:column;gap:.7rem;position:relative}
+.pk.hi{background:var(--pet);color:#fff;border-color:var(--pet)}
+.pk .tag{position:absolute;top:-12px;right:18px;background:var(--mint);color:var(--pet);font-size:.66rem;font-weight:800;letter-spacing:.1em;padding:.35rem .7rem;border-radius:999px}
+.pk h3{font-size:1.25rem;font-weight:800}
+.pk .price{font-size:2rem;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.pk .price small{font-size:.8rem;font-weight:600;color:var(--sub);letter-spacing:0;margin-left:.3rem}
+.pk.hi .price{color:var(--mint)}.pk.hi .price small{color:var(--mint2)}
+.pk ul{margin:.3rem 0 0;padding:.9rem 0 0;border-top:1px solid var(--sand);list-style:none;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.pk.hi ul{border-color:rgba(185,233,217,.25)}
+.pk li{display:flex;gap:.55rem;font-size:.88rem;line-height:1.4}
+.pk li::before{content:"";flex:none;width:18px;height:18px;margin-top:1px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F7A62' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
+.pk.hi li::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236EE7B7' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
+.pk .btn{margin-top:.6rem}
+.note{font-size:.82rem;color:var(--sub);margin-top:1.2rem;line-height:1.5}
+
+/* process */
+.steps{display:grid;gap:1rem}
+.step{display:flex;gap:1rem;align-items:flex-start;padding:1.3rem;border-radius:22px;background:#fff;border:1px solid var(--sand)}
+.step b{font-size:2.4rem;line-height:.9;color:#2FBF8F;font-weight:800;width:40px;flex:none}
+.step h3{font-size:1.1rem;font-weight:800;margin-bottom:.3rem}
+.step p{margin:0;font-size:.88rem;color:var(--sub);line-height:1.5}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{font-size:clamp(2.4rem,10vw,4.4rem);font-weight:800;margin:.7rem 0 1rem}
+.contact p{color:var(--mint2);max-width:40ch;margin:0 auto 1.8rem;line-height:1.6}
+.contact .ctas{display:flex;flex-direction:column;align-items:center;gap:.7rem}
+.contact .info{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:center;gap:1.2rem;color:var(--mint2);font-size:.9rem}
+footer{background:var(--deep);color:var(--mint2);font-size:.78rem;padding:1.6rem 0 6rem;text-align:center}
+
+/* floating WA */
+.wa-fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 14px 28px -8px rgba(37,211,102,.6);color:#fff}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:90;background:rgba(5,20,20,.88);display:none;align-items:center;justify-content:center;padding:1rem}
+.modal.on{display:flex}
+.modal video{max-height:86vh;width:auto;max-width:100%;border-radius:20px;background:#000}
+.modal img{max-height:88vh;width:auto;max-width:100%;border-radius:14px}
+.modal .x{position:absolute;top:1rem;right:1rem;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.4);color:#fff;font-size:1.1rem}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media(min-width:760px){
+  .links{display:flex}
+  .hero{padding:8rem 0 6rem}
+  .hero-grid{grid-template-columns:1.1fr .9fr}
+  .stats .wrap{grid-template-columns:repeat(4,1fr)}
+  .works{grid-template-columns:repeat(2,1fr)}
+  .svcs{grid-template-columns:repeat(2,1fr)}
+  .pk-group.on{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .contact .ctas{flex-direction:row;justify-content:center}
+}
+@media(min-width:1040px){
+  .works{grid-template-columns:repeat(3,1fr)}
+  .svcs{grid-template-columns:repeat(4,1fr)}
+  .pk-group.on{grid-template-columns:repeat(4,1fr)}
+  .pk-group.three.on{grid-template-columns:repeat(3,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-  <main>
-    <h1>Vitrines digitais</h1>
-    <p>A sua loja inteira num só link. Para consultoras e pequenos negócios em Luanda.</p>
-    <a href="https://wa.me/244939949702?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20vitrine%20digital.">Quero a minha vitrine</a>
-    <small>Mini Escritório – Digital · Viana, Luanda</small>
-  </main>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#topo">
+      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="6" width="36" height="46" rx="6" fill="#F5F2EB"/><path d="M18 18h20M18 26h20M18 34h11" stroke="#0F3D3E" stroke-width="3.5" stroke-linecap="round"/><path d="M36 32 L56 41 L47 44 L44 53z" fill="#6EE7B7" stroke="#0F3D3E" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <span><b>Mini Escritório</b><small>DIGITAL</small></span>
+    </a>
+    <nav class="links"><a href="#trabalhos">Trabalhos</a><a href="#servicos">Serviços</a><a href="#pacotes">Pacotes</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn btn-mint btn-sm" data-wa="Olá! Vi o vosso portfólio e quero saber mais." href="#">Pedir orçamento</a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Portfólio · Viana, Luanda</p>
+      <h1>Fazemos o seu negócio aparecer<span class="dot">.</span></h1>
+      <p class="lead">Vídeos com motion graphics, landing pages, sites e design para pequenos negócios. Veja o que já fizemos e imagine o seu.</p>
+      <div class="ctas">
+        <a class="btn btn-mint" href="#trabalhos">Ver trabalhos</a>
+        <a class="btn btn-ghost" data-wa="Olá! Quero um orçamento." href="#">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#6EE7B7"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.41-1.42a9.85 9.85 0 0 0 4.63 1.18h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2"/></svg>
+          Falar no WhatsApp</a>
+      </div>
+      <div class="tags"><span>Motion graphics</span><span>Landing pages</span><span>Sites</span><span>Design gráfico</span></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="phone"><video src="media/loja_loop.mp4" poster="media/loja_capa.jpg" autoplay muted loop playsinline></video></div>
+      <div class="chip-float cf1"><i>▶</i>Motion graphics</div>
+      <div class="chip-float cf2"><i>⌘</i>Landing pages</div>
+      <div class="chip-float cf3"><i>✦</i>Design premium</div>
+      <svg class="cursor" viewBox="30 28 30 30"><path d="M36 32 L56 41 L47 44 L44 53z" fill="#6EE7B7" stroke="#0F3D3E" stroke-width="2" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="stat"><b>3 formatos</b><span>em cada vídeo: 9:16, 1:1 e 16:9</span></div>
+    <div class="stat"><b>1 link</b><span>para a sua loja inteira</span></div>
+    <div class="stat"><b>3–5 dias</b><span>prazo normal de entrega</span></div>
+    <div class="stat"><b>Viana</b><span>atendimento em Luanda e online</span></div>
+  </div>
+</section>
+
+<section class="sec light" id="trabalhos">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Trabalhos</p>
+      <h2>Feito por nós<span class="dot">.</span></h2>
+      <p>Projectos reais, prontos a ver. Toque num trabalho para o abrir.</p>
+    </div>
+    <div class="filters" role="tablist">
+      <button class="on" data-f="todos">Todos</button>
+      <button data-f="video">Vídeo</button>
+      <button data-f="web">Sites e landing pages</button>
+      <button data-f="design">Design</button>
+    </div>
+    <div class="works">
+      <article class="work rv" data-k="video">
+        <button class="work-media vid" data-video="media/loja.mp4" aria-label="Ver o vídeo A loja que ninguém encontrava">
+          <span class="mini"><img src="media/loja_capa.jpg" alt="Capa do vídeo: 0 resultados para Bolos do Sr. Adão"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="#0F3D3E"><path d="M8 5v14l11-7z"/></svg></span></span>
+        </button>
+        <div class="work-body">
+          <span class="kind">Vídeo · Motion graphics</span>
+          <h3>A loja que ninguém encontrava</h3>
+          <p>Uma pastelaria invisível no Google ganha uma página e passa a receber encomendas. Narração, texto animado e efeitos de movimento, em 35 segundos.</p>
+          <div class="row"><span class="pill">Roteiro</span><span class="pill">Narração</span><span class="pill">9:16 · 1:1 · 16:9</span></div>
+        </div>
+      </article>
+
+      <article class="work rv" data-k="web">
+        <a class="work-media trio" href="https://19xilo.github.io/vitrines/natalia/" target="_blank" rel="noopener" aria-label="Abrir a vitrine da Natália de Oliveira">
+          <img src="media/nat_natal.jpg" alt="Secção de presentes de Natal"><img src="media/nat_hero.jpg" alt="Início da vitrine"><img src="media/nat_cart.jpg" alt="Carrinho de encomenda"></a>
+        <div class="work-body">
+          <span class="kind">Landing page · Vitrine digital</span>
+          <h3>Vitrine da Natália de Oliveira</h3>
+          <p>Moda e beleza num só link: catálogo com filtros, carrinho que envia a encomenda para o WhatsApp, kits de Natal e quiz de fragrância.</p>
+          <div class="row"><span class="pill">Carrinho → WhatsApp</span><span class="pill">Quiz</span><span class="pill">Telemóvel e computador</span></div>
+          <a class="btn btn-pet btn-sm" style="margin-top:.6rem;align-self:flex-start" href="https://19xilo.github.io/vitrines/natalia/" target="_blank" rel="noopener">Abrir a página ↗</a>
+        </div>
+      </article>
+
+      <article class="work rv" data-k="web">
+        <a class="work-media browser" href="https://gaudium.ao" target="_blank" rel="noopener" aria-label="Abrir gaudium.ao">
+          <div class="bwin"><div class="bbar"><i></i><i></i><i></i><span>gaudium.ao</span></div>
+            <div class="bbody"><small>SITE INSTITUCIONAL</small><b>Gaudium Suporte Empresarial</b><small>Várias páginas · modo claro e escuro · painel de administração</small><em>Ver o site ↗</em></div></div>
+        </a>
+        <div class="work-body">
+          <span class="kind">Site institucional</span>
+          <h3>Gaudium Suporte Empresarial</h3>
+          <p>Site oficial com várias páginas, destaque animado, modo claro e escuro e painel protegido para actualizar conteúdos.</p>
+          <div class="row"><span class="pill">Multipágina</span><span class="pill">Painel de gestão</span></div>
+          <a class="btn btn-pet btn-sm" style="margin-top:.6rem;align-self:flex-start" href="https://gaudium.ao" target="_blank" rel="noopener">Abrir o site ↗</a>
+        </div>
+      </article>
+
+      <article class="work rv" data-k="design">
+        <div class="work-media mosaic">
+          <img src="media/premium1.jpg" alt="Série Premium: Vestido" data-zoom>
+          <img src="media/premium2.jpg" alt="Série Premium: Contratado" data-zoom>
+          <img src="media/premium3.jpg" alt="Série Premium: Embarque" data-zoom>
+          <img src="media/post24.jpg" alt="Post: CV com notificações" data-zoom>
+        </div>
+        <div class="work-body">
+          <span class="kind">Design · Redes sociais</span>
+          <h3>Série Premium</h3>
+          <p>Posts com acabamento de agência: telemóveis em 3D, cartões de embarque e documentos aprovados, sempre com a identidade da marca.</p>
+          <div class="row"><span class="pill">Instagram</span><span class="pill">Facebook</span><span class="pill">Status</span></div>
+        </div>
+      </article>
+
+      <article class="work rv" data-k="design">
+        <div class="work-media mosaic">
+          <img src="media/quemsomos.jpg" alt="Carrossel Quem somos, capa" data-zoom>
+          <img src="media/quemsomos4.jpg" alt="Carrossel Quem somos, serviços" data-zoom>
+          <img src="media/motion1.jpg" alt="Campanha Em movimento, capa" data-zoom>
+          <img src="media/motion3.jpg" alt="Campanha Em movimento, pacotes" data-zoom>
+        </div>
+        <div class="work-body">
+          <span class="kind">Design · Carrosséis</span>
+          <h3>Carrosséis que se deslizam até ao fim</h3>
+          <p>"Quem somos" e "Em movimento": carrosséis com narrativa, tipografia forte e chamada para acção no último slide.</p>
+          <div class="row"><span class="pill">Carrossel</span><span class="pill">Campanha</span></div>
+        </div>
+      </article>
+
+      <article class="work rv" data-k="design">
+        <div class="work-media mosaic">
+          <img src="media/post26.jpg" alt="Post: passaporte e embarque" data-zoom>
+          <img src="media/premium3.jpg" alt="Série Premium: Embarque" data-zoom>
+          <img src="media/motion1.jpg" alt="Capa Em movimento" data-zoom>
+          <img src="media/premium1.jpg" alt="Série Premium: Vestido" data-zoom>
+        </div>
+        <div class="work-body">
+          <span class="kind">Identidade visual</span>
+          <h3>Mini Escritório – Digital</h3>
+          <p>A nossa própria marca: logótipo, paleta, capas de destaques, posts, stories e vídeos, tudo com a mesma linguagem.</p>
+          <div class="row"><span class="pill">Logótipo</span><span class="pill">Kit de marca</span><span class="pill">Destaques</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="servicos">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Serviços</p>
+      <h2>O que fazemos<span class="dot">.</span></h2>
+      <p>Da ideia ao ficheiro pronto a publicar. Com as suas cores, o seu logo e a sua voz.</p>
+    </div>
+    <div class="svcs">
+      <div class="svc rv"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F3D3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12v12H4z"/><path d="M16 10l5-3v10l-5-3"/></svg></div><h3>Vídeo e motion graphics</h3><p>Reels editados, vídeos 100% animados, logos em movimento e narração profissional.</p><ul><li>Reels</li><li>Status</li><li>YouTube</li></ul></div>
+      <div class="svc rv"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F3D3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/></svg></div><h3>Landing pages e vitrines</h3><p>A sua loja inteira num só link, com catálogo, carrinho e encomendas directas no WhatsApp.</p><ul><li>Consultoras</li><li>Lojas</li><li>Eventos</li></ul></div>
+      <div class="svc rv"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F3D3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div><h3>Sites institucionais</h3><p>Sites com várias páginas, domínio próprio e painel para actualizar os conteúdos sozinho.</p><ul><li>Empresas</li><li>Escolas</li><li>ONG</li></ul></div>
+      <div class="svc rv"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F3D3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></div><h3>Design e documentos</h3><p>Posts, carrosséis, flyers, logótipos, CV profissionais e trabalhos académicos bem apresentados.</p><ul><li>Redes sociais</li><li>Impressão</li><li>CV</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="pacotes">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Pacotes</p>
+      <h2>Escolha o seu<span class="dot">.</span></h2>
+      <p>Preços claros para começar. Projectos maiores ou diferentes têm orçamento à medida.</p>
+    </div>
+    <div class="tabs" role="tablist"><button class="on" data-t="pv">Vídeo</button><button data-t="pw">Landing page</button></div>
+
+    <div class="pk-group on" id="pv">
+      <div class="pk"><h3>Reel Editado</h3><div class="price">15.000 Kz<small>por vídeo</small></div><ul><li>Você grava, nós editamos</li><li>Até 60 segundos</li><li>Cortes, cor, música e legendas</li><li>1 formato · 1 revisão</li></ul><a class="btn btn-pet btn-sm" href="#" data-wa="Olá! Quero o pacote Reel Editado.">Quero este</a></div>
+      <div class="pk"><h3>Motion Reel</h3><div class="price">35.000 Kz<small>por vídeo</small></div><ul><li>Até 30 s, 100% animado</li><li>Texto e logo em movimento</li><li>Música e efeitos sonoros</li><li>9:16 · 2 revisões</li></ul><a class="btn btn-pet btn-sm" href="#" data-wa="Olá! Quero o pacote Motion Reel.">Quero este</a></div>
+      <div class="pk hi"><span class="tag">MAIS COMPLETO</span><h3>Motion Premium</h3><div class="price">65.000 Kz<small>por vídeo</small></div><ul><li>Até 60 s, roteiro incluído</li><li>Narração profissional</li><li>3 formatos + capa</li><li>2 revisões</li></ul><a class="btn btn-mint btn-sm" href="#" data-wa="Olá! Quero o pacote Motion Premium.">Quero este</a></div>
+      <div class="pk"><h3>Marca Activa</h3><div class="price">90.000 Kz<small>por mês</small></div><ul><li>4 vídeos por mês</li><li>2 Reels editados</li><li>2 Motion Reels</li><li>Calendário de publicação</li></ul><a class="btn btn-pet btn-sm" href="#" data-wa="Olá! Quero o pacote Marca Activa.">Quero este</a></div>
+    </div>
+
+    <div class="pk-group three" id="pw">
+      <div class="pk hi"><span class="tag">LANÇAMENTO</span><h3>Vitrine Digital</h3><div class="price">15.000 Kz<small>pagamento único</small></div><ul><li>A sua loja num só link</li><li>Catálogo com fotos e preços</li><li>Botão de encomenda no WhatsApp</li><li>Endereço gratuito incluído</li></ul><a class="btn btn-mint btn-sm" href="#" data-wa="Olá! Quero uma Vitrine Digital.">Quero a minha</a></div>
+      <div class="pk"><h3>Actualização mensal</h3><div class="price">3.000 Kz<small>por mês</small></div><ul><li>Opcional</li><li>Novos produtos e preços</li><li>Promoções do mês</li></ul><a class="btn btn-pet btn-sm" href="#" data-wa="Olá! Quero saber da actualização mensal da vitrine.">Saber mais</a></div>
+      <div class="pk"><h3>Domínio próprio</h3><div class="price">24.900 Kz<small>por ano</small></div><ul><li>Endereço .ao ou .com com o seu nome</li><li>Configuração: 5.000 Kz (uma vez)</li><li>Registado em seu nome</li></ul><a class="btn btn-pet btn-sm" href="#" data-wa="Olá! Quero um domínio próprio para a minha vitrine.">Saber mais</a></div>
+    </div>
+    <p class="note">Pagamento de 50% no início e 50% na entrega. Urgência e projectos à medida sob consulta.</p>
+  </div>
+</section>
+
+<section class="sec light" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head rv"><p class="eyebrow">Como funciona</p><h2>Simples assim<span class="dot">.</span></h2></div>
+    <div class="steps">
+      <div class="step rv"><b>1</b><div><h3>Conte-nos a ideia</h3><p>Pelo WhatsApp: o que vende, para quem, e o que já tem (fotos, vídeos, logo).</p></div></div>
+      <div class="step rv"><b>2</b><div><h3>Aprove o plano</h3><p>Mostramos o roteiro ou o esboço antes de começar a produção.</p></div></div>
+      <div class="step rv"><b>3</b><div><h3>Receba pronto</h3><p>Ficheiros e links prontos a publicar, nos formatos de que precisa.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark contact" id="contacto">
+  <div class="wrap">
+    <p class="eyebrow rv">Contacto</p>
+    <h2 class="rv">Vamos pôr o seu negócio a aparecer<span class="dot">?</span></h2>
+    <p class="rv">Mande uma mensagem com a sua ideia. Respondemos no mesmo dia, com uma proposta clara.</p>
+    <div class="ctas rv">
+      <a class="btn btn-mint" href="#" data-wa="Olá! Vi o vosso portfólio e quero um orçamento.">WhatsApp 939 949 702</a>
+      <a class="btn btn-ghost" href="https://instagram.com/mini_escritorio" target="_blank" rel="noopener">Instagram @mini_escritorio</a>
+    </div>
+    <div class="info"><span>📍 Viana, Luanda</span><span>🕗 Seg–Sáb</span><span>🌍 Atendimento online</span></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Mini Escritório – Digital · Viana, Luanda · <a href="https://19xilo.github.io/vitrines/natalia/" style="color:var(--mint)">Vitrines</a></div>
+</footer>
+
+<a class="wa-fab" href="#" data-wa="Olá! Vi o vosso portfólio." aria-label="Falar no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.41-1.42a9.85 9.85 0 0 0 4.63 1.18h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2m0 18.02a8.1 8.1 0 0 1-4.14-1.14l-.3-.18-3.08.81.82-3-.19-.31a8.13 8.13 0 0 1-1.25-4.29c0-4.49 3.66-8.14 8.15-8.14 2.18 0 4.22.85 5.76 2.39a8.08 8.08 0 0 1 2.39 5.76c0 4.49-3.67 8.15-8.16 8.15"/></svg>
+</a>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><button class="x" id="mx" aria-label="Fechar">✕</button><div id="mbody"></div></div>
+
+<script>
+const WA="244939949702";
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(a.dataset.wa);a.target="_blank";a.rel="noopener";});
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;document.querySelectorAll('.work').forEach(w=>w.classList.toggle('hide',f!=='todos'&&w.dataset.k!==f));});
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.pk-group').forEach(g=>g.classList.toggle('on',g.id===b.dataset.t));});
+const modal=document.getElementById('modal'),mbody=document.getElementById('mbody');
+function close(){modal.classList.remove('on');mbody.innerHTML='';document.body.style.overflow=''}
+function open(html){mbody.innerHTML=html;modal.classList.add('on');document.body.style.overflow='hidden'}
+document.querySelectorAll('[data-video]').forEach(b=>b.onclick=()=>open(`<video src="${b.dataset.video}" poster="media/loja_capa.jpg" controls autoplay playsinline></video>`));
+document.querySelectorAll('[data-zoom]').forEach(i=>i.onclick=()=>open(`<img src="${i.src}" alt="${i.alt}">`));
+document.getElementById('mx').onclick=close;modal.onclick=e=>{if(e.target===modal)close()};
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+</script>
 </body>
 </html>

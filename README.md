@@ -1,5 +1,7 @@
-# Vitrines
+# Mini Escritório – Digital
 
-Vitrines digitais feitas pelo Mini Escritório – Digital. Uma pasta por cliente:
+Portfólio: https://19xilo.github.io/vitrines/
+
+Vitrines de clientes, uma pasta por cliente:
 
 - `natalia/` — Natália de Oliveira
